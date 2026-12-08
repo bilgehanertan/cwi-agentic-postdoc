@@ -3,7 +3,10 @@
 **Computer Security group at CWI (Centrum Wiskunde & Informatica)**
 Amsterdam, The Netherlands | Led by Prof. Marten van Dijk
 
+> **[Apply here](https://www.cwi.nl/en/jobs/vacancies/1367954/)**
+
 > **[Download / View the PDF posting](./Safety-for-Agentic-AI-Postdoc-CWI.pdf)**
+
 
 ---
 
